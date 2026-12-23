@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Diseñador del juego</title>
+<link rel="stylesheet" href="css/disenador.css">
+</head>
+<body>
+<main>
+  <form id="panel" autocomplete="off"></form>
+  <section id="vista" aria-label="Vista previa">
+    <div class="tabs" role="group" aria-label="Qué enseñar">
+      <button type="button" data-scene="mesa" aria-pressed="true">Mesa</button>
+      <button type="button" data-scene="carta" aria-pressed="false">Carta</button>
+      <button type="button" data-scene="portada" aria-pressed="false">Portada</button>
+      <a href="index.html">Volver al juego</a>
+    </div>
+    <div class="frames"><iframe title="Vista previa del juego"></iframe><iframe title="Vista previa del juego" class="off"></iframe></div>
+  </section>
+</main>
+<footer>
+  <button type="button" class="main" data-do="download">Descargar diseno.js</button>
+  <button type="button" data-do="try">Probar en este navegador</button>
+  <button type="button" class="text" data-do="reset">Volver al original</button>
+  <p id="note" role="status">Los cambios se ven al momento, pero no se guardan hasta que descargues el archivo.</p>
+</footer>
+<script src="js/diseno.js"></script>
+<script src="js/tema.js"></script>
+<script src="js/data.js"></script>
+<script src="js/art.js"></script>
+<script src="js/disenador.js"></script>
+</body>
+</html>

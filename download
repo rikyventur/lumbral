@@ -1,0 +1,3 @@
+# Material de partida, no forma parte de la web
+*.pdf
+node_modules/
