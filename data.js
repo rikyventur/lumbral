@@ -1,8 +1,8 @@
 // Contenido del juego: luces, linajes, criaturas, ancestros y mentores.
 // Los nombres que hayas cambiado en diseno.js tienen preferencia sobre los de aquí.
 const LumbralData = ((T) => {
-  const COLORS = ['ambar', 'coral', 'musgo', 'anil', 'malva'];
-  const WILD = 'chispa';
+  const COLORS = ['amarillo', 'rojo', 'verde', 'azul', 'rosa'];
+  const WILD = 'Caramelo Raro';
   const COLOR_NAMES = Object.fromEntries([...COLORS, WILD].map((c) => [c, T.luces[c].nombre]));
   const ORIGINAL = { linajes: {}, mentores: {}, ancestros: {} };
   const own = (group, id, def) => { ORIGINAL[group][id] = def; return T[group][id] || def; };
